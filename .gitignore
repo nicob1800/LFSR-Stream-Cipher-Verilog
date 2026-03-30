@@ -1,0 +1,5 @@
+# Simulation outputs
+a.out
+*.vcd
+*.out
+*.log
